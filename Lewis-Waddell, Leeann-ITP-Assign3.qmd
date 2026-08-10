@@ -1,0 +1,86 @@
+---
+title: "ITP-Shopify Store - Assignment 3 - Product Catalog Development"
+author: "Leeann Lewis-Waddell"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# **Product List**
+
+1.  Content Creator Tote Bag — \$18.00
+
+2.  Lavalier Microphone — \$28.00
+
+3.  Mini Clip-On Ring Light — \$16.00
+
+4.  Ring Light Grip Phone Case — \$22.00
+
+5.  The Creator OS — Notion Template — \$10.00
+
+6.  The Pocket Stand — Mobile Tripod — \$30.00
+
+7.  UGC Creator Sticker Pack — \$8.00
+
+8.  UGC U. Content Planner (Customizable) — \$20.00
+
+# **Product Information**
+
+![](images/clipboard-3837776250.png)
+
+![](images/clipboard-1442445430.png)
+
+![](images/clipboard-1581826378.png)
+
+![](images/clipboard-4231236465.png)
+
+![](images/clipboard-115584140.png)
+
+![](images/clipboard-2562239459.png)
+
+![](images/clipboard-2507102029.png)
+
+![](images/clipboard-3309941878.png)
+
+![](images/clipboard-3440626416.png)
+
+# **Product Descriptions** 
+
+| \# | Product Name | Price | Description |
+|----|---------------------|---------|---------------------------------------|
+| 1 | Ring Light Grip Phone Case | \$22.00 | Film hands-free, steady shots with this phone case featuring a built-in grip stand and cold-shoe mount for mini lights or mics. Designed for creators who shoot on the move and need stability without extra gear. |
+| 2 | Content Creator Tote Bag | \$18.00 | A durable, everyday tote made for creators on the go. Roomy enough for your ring light, laptop, and props, this canvas tote keeps your gear organized between shoots and looks good doing it. |
+| 3 | Lavalier Microphone | \$28.00 | A clip-on lavalier mic that delivers clear, professional-quality audio for UGC videos, reviews, and talking-head content. Plug-and-play compatibility means no complicated setup between shoots. |
+| 4 | The Pocket Stand — Mobile Tripod | \$30.00 | The compact desktop tripod built for mobile-first creators. Its 360° ball head locks your phone at any angle — flat lay, eye level, or overhead — while the weighted three-leg base keeps every shot stable on a desk, countertop, or shelf. Lightweight enough to toss in your bag, sturdy enough to trust on set. Compatible with all smartphones via universal phone mount. |
+| 5 | The Creator OS — Notion Template | \$10.00 | A done-for-you Notion template designed to help content creators and small business owners manage everything in one place: brand deals, monthly income, content pipeline, and daily tasks — without juggling five different apps. Instant download; duplicate to your workspace and start the same day. |
+| 6 | UGC Creator Sticker Pack | \$8.00 | A set of 10 vinyl stickers designed for creators, made to decorate laptops, water bottles, planners, or camera gear. Waterproof and fade-resistant, they're a fun way to rep the creator lifestyle. |
+| 7 | UGC U. Content Planner (Customizable) | \$20.00 | Gives creators and small business owners one place to manage it all: content strategy, brand deals, and income tracking built around the way you actually work. Includes a physical hardcover plus a digital PDF download. |
+| 8 | Mini Clip-On Ring Light | \$16.00 | A compact, rechargeable ring light that clips directly onto your phone for on-the-go filming. Three brightness settings help you get clean, even lighting for UGC videos no matter where you're shooting. |
+
+# **Assortment Strategy**
+
+The eight products in the UGC University catalog form a cohesive "creator starter kit," built around the full workflow of a content creator rather than a single product category. The lineup spans three functional groups: filming gear, organizational tools, and brand facing merchandise. This mix reflects how an actual UGC creator operates day to day: they need equipment to produce quality video and audio, a system to manage brand deals and deadlines, and everyday items that reinforce their identity as a creator.
+
+By offering products across these categories instead of one narrow niche, my store gives customers multiple entry points and encourages larger basket sizes, since a customer who buys a ring light might also pick up the planner or tote bag to round out their setup. This structure mirrors real world assortment planning, where a retailer curates complementary products so that each item strengthens the appeal of the others rather than competing with them.
+
+# **CPP Farm Store Application**
+
+The CPP Farm Store would do well to consider organizing its online product presentation around the same principle of complementary categories rather than a flat list of items.
+
+Since we are focused on optimizing its core service offering, the gift basket service, which is inherently customizable, the website should let customers build a basket by selecting size, theme, and specific contents, much like a customer configuring a bundle rather than choosing a single fixed product. Clear categorization matters here too, grouping items by occasion (birthday, holiday, sympathy), by theme (gourmet, local produce, self care), or by price tier gives customers an easy way to compare options and find something that fits their needs quickly.
+
+High quality product photography and specific, benefit driven descriptions are also essential, since a customer cannot physically see or smell the basket contents the way they could walking into the store, so the online presentation has to do the work of building trust and desire that an in person visit currently does. Most importantly, the ability to track and accurately reflect up to the minute stock or availability information, especially for seasonal or limited items, would help the Farm Store manage customer expectations and avoid the kind of miscommunication that can happen with their current analog strategy utilizing phone or walk in orders.
+
+# Appendix
+
+-   GitHub Repo
+
+-   GitHub Pages
