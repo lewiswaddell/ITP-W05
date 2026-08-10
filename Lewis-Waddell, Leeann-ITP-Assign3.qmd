@@ -81,6 +81,6 @@ High quality product photography and specific, benefit driven descriptions are a
 
 # Appendix
 
--   GitHub Repo
+-   [GitHub Repo](https://github.com/lewiswaddell/ITP-W05.git)
 
--   GitHub Pages
+-   [GitHub Pages](https://lewiswaddell.github.io/ITP-W05/)
